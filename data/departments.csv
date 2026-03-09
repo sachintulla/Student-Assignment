@@ -1,0 +1,6 @@
+department_id,department_name,manager_id,budget,location
+101,Engineering,18,500000,New York
+102,Data Science,15,350000,Chicago
+103,Product,8,400000,San Francisco
+104,Human Resources,11,150000,Boston
+105,Marketing,16,200000,Austin
