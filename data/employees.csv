@@ -1,0 +1,21 @@
+employee_id,first_name,last_name,department_id,job_title,salary,hire_date,city
+1,Alice,Johnson,101,Software Engineer,95000,2019-03-15,New York
+2,Bob,Smith,102,Data Analyst,72000,2020-07-01,Chicago
+3,Carol,Williams,101,Senior Engineer,115000,2017-11-20,New York
+4,David,Brown,103,Product Manager,105000,2018-05-10,San Francisco
+5,Eve,Davis,102,Data Scientist,98000,2021-01-25,Chicago
+6,Frank,Miller,104,HR Specialist,62000,2016-09-08,Boston
+7,Grace,Wilson,101,Software Engineer,88000,2022-04-30,New York
+8,Henry,Moore,103,Product Manager,110000,2015-12-01,San Francisco
+9,Irene,Taylor,105,Marketing Lead,78000,2020-03-18,Austin
+10,Jack,Anderson,102,Data Analyst,71000,2021-08-14,Chicago
+11,Karen,Thomas,104,HR Manager,82000,2014-06-23,Boston
+12,Leo,Jackson,105,Marketing Analyst,65000,2022-09-05,Austin
+13,Mia,White,101,DevOps Engineer,92000,2019-07-17,New York
+14,Nathan,Harris,103,Business Analyst,75000,2020-11-30,San Francisco
+15,Olivia,Martin,102,Senior Data Scientist,120000,2016-04-11,Chicago
+16,Paul,Garcia,105,Marketing Manager,88000,2018-02-28,Austin
+17,Quinn,Martinez,104,HR Specialist,60000,2023-01-10,Boston
+18,Rachel,Robinson,101,Tech Lead,130000,2013-08-19,New York
+19,Steve,Clark,103,Product Analyst,70000,2021-06-07,San Francisco
+20,Tina,Rodriguez,102,Data Engineer,85000,2020-05-22,Chicago

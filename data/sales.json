@@ -1,0 +1,22 @@
+[
+  {"sale_id": 1, "employee_id": 1, "product": "Laptop", "category": "Electronics", "quantity": 2, "unit_price": 1200.00, "sale_date": "2023-01-05", "region": "East"},
+  {"sale_id": 2, "employee_id": 3, "product": "Monitor", "category": "Electronics", "quantity": 5, "unit_price": 350.00, "sale_date": "2023-01-12", "region": "East"},
+  {"sale_id": 3, "employee_id": 5, "product": "Desk Chair", "category": "Furniture", "quantity": 10, "unit_price": 280.00, "sale_date": "2023-01-20", "region": "Midwest"},
+  {"sale_id": 4, "employee_id": 2, "product": "Keyboard", "category": "Electronics", "quantity": 20, "unit_price": 75.00, "sale_date": "2023-02-03", "region": "Midwest"},
+  {"sale_id": 5, "employee_id": 4, "product": "Standing Desk", "category": "Furniture", "quantity": 3, "unit_price": 600.00, "sale_date": "2023-02-15", "region": "West"},
+  {"sale_id": 6, "employee_id": 9, "product": "Headphones", "category": "Electronics", "quantity": 8, "unit_price": 120.00, "sale_date": "2023-02-22", "region": "South"},
+  {"sale_id": 7, "employee_id": 12, "product": "Laptop", "category": "Electronics", "quantity": 3, "unit_price": 1200.00, "sale_date": "2023-03-01", "region": "South"},
+  {"sale_id": 8, "employee_id": 7, "product": "Webcam", "category": "Electronics", "quantity": 15, "unit_price": 95.00, "sale_date": "2023-03-10", "region": "East"},
+  {"sale_id": 9, "employee_id": 10, "product": "Whiteboard", "category": "Office Supplies", "quantity": 4, "unit_price": 180.00, "sale_date": "2023-03-18", "region": "Midwest"},
+  {"sale_id": 10, "employee_id": 16, "product": "Projector", "category": "Electronics", "quantity": 2, "unit_price": 850.00, "sale_date": "2023-03-25", "region": "South"},
+  {"sale_id": 11, "employee_id": 1, "product": "Mouse", "category": "Electronics", "quantity": 25, "unit_price": 45.00, "sale_date": "2023-04-02", "region": "East"},
+  {"sale_id": 12, "employee_id": 14, "product": "Filing Cabinet", "category": "Furniture", "quantity": 6, "unit_price": 250.00, "sale_date": "2023-04-10", "region": "West"},
+  {"sale_id": 13, "employee_id": 20, "product": "USB Hub", "category": "Electronics", "quantity": 30, "unit_price": 35.00, "sale_date": "2023-04-18", "region": "Midwest"},
+  {"sale_id": 14, "employee_id": 8, "product": "Standing Desk", "category": "Furniture", "quantity": 5, "unit_price": 600.00, "sale_date": "2023-05-05", "region": "West"},
+  {"sale_id": 15, "employee_id": 13, "product": "Monitor", "category": "Electronics", "quantity": 7, "unit_price": 350.00, "sale_date": "2023-05-14", "region": "East"},
+  {"sale_id": 16, "employee_id": 6, "product": "Notebook", "category": "Office Supplies", "quantity": 50, "unit_price": 8.00, "sale_date": "2023-05-22", "region": "East"},
+  {"sale_id": 17, "employee_id": 19, "product": "Laptop", "category": "Electronics", "quantity": 4, "unit_price": 1200.00, "sale_date": "2023-06-01", "region": "West"},
+  {"sale_id": 18, "employee_id": 11, "product": "Desk Lamp", "category": "Office Supplies", "quantity": 12, "unit_price": 55.00, "sale_date": "2023-06-12", "region": "East"},
+  {"sale_id": 19, "employee_id": 15, "product": "Headphones", "category": "Electronics", "quantity": 6, "unit_price": 120.00, "sale_date": "2023-06-20", "region": "Midwest"},
+  {"sale_id": 20, "employee_id": 17, "product": "Printer", "category": "Electronics", "quantity": 2, "unit_price": 420.00, "sale_date": "2023-07-08", "region": "East"}
+]
